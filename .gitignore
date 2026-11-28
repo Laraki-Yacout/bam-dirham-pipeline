@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# Data and build outputs
+data/raw/
+*.duckdb
+*.duckdb.wal
+transform/target/
+transform/logs/
+transform/dbt_packages/
+
+# Power BI local cache
+powerbi/**/.pbi/cache.abf
+powerbi/**/.pbi/localSettings.json
+
+# OS
+.DS_Store
+Thumbs.db
