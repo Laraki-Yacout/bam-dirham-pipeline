@@ -59,7 +59,7 @@ def sample(name, rows):
 
 
 def call(name, env_var, path, params):
-    key = os.environ.get(env_var, "")
+    key = os.environ.get(env_var, "").strip()
     url = f"{BASE}{path}?{urllib.parse.urlencode(params)}"
     entry = {"name": name, "url": url, "key_present": bool(key)}
     req = urllib.request.Request(url, headers={
@@ -79,7 +79,8 @@ def call(name, env_var, path, params):
         headers = e.headers
     except Exception as e:  # network-level failure (DNS, timeout, blocked IP)
         entry["status"] = None
-        entry["error"] = f"{type(e).__name__}: {e}"
+        message = f"{type(e).__name__}: {e}"
+        entry["error"] = message.replace(key, "***") if key else message
         return entry
     entry["seconds"] = round(time.time() - start, 2)
     entry["headers"] = {k: v for k, v in headers.items()
@@ -100,8 +101,14 @@ def call(name, env_var, path, params):
 
 def main():
     results = []
+    keys = [os.environ.get(v, "").strip() for v in ("BAM_KEY_COURS", "BAM_KEY_TAUX", "BAM_KEY_ADJU")]
     for name, env_var, path, params in CALLS:
         entry = call(name, env_var, path, params)
+        # Safety net: never let a key reach the report, whatever the error text says.
+        text = json.dumps(entry, ensure_ascii=False)
+        if any(k and k in text for k in keys):
+            entry = {"name": name, "status": entry.get("status"),
+                     "error": "redacted: response or error contained a key"}
         print(f"{name:40s} status={entry.get('status')} rows={entry.get('n_rows')}")
         results.append(entry)
         time.sleep(1)
