@@ -22,7 +22,7 @@ BASE = "https://api.centralbankofmorocco.ma"
 REPORT = Path("probe/report.json")
 
 FX_DATES = ["2026-11-20", "2024-01-02", "2023-12-29", "2020-03-10",
-            "2015-01-05", "2010-01-04", "2005-01-03"]
+            "2019-01-02", "2018-01-02", "2017-01-03", "2016-01-04", "2015-01-06"]
 CURVE_DATES = ["2026-11-20", "2024-01-02", "2020-03-10", "2015-01-05", "2010-01-04"]
 
 CALLS = [
@@ -33,8 +33,6 @@ CALLS = [
      "/cours/Version1/api/CoursVirement", {"date": "2026-11-20"}),
     ("fx_virement_eur_2026-11-20", "BAM_KEY_COURS",
      "/cours/Version1/api/CoursVirement", {"libDevise": "EUR", "date": "2026-11-20T17:00:00"}),
-    ("fx_bbe_2026-11-20", "BAM_KEY_COURS", "/cours/Version1/api/CoursBBE",
-     {"date": "2026-11-20T17:00:00"}),
     *[(f"curve_{d}", "BAM_KEY_TAUX", "/mo/Version1/api/CourbeBDT",
        {"dateCourbe": d}) for d in CURVE_DATES],
     ("policy_ops_2020_2026", "BAM_KEY_ADJU", "/adju/Version1/api/GenTELADJ",
@@ -62,6 +60,18 @@ def call(name, env_var, path, params):
     key = os.environ.get(env_var, "").strip()
     url = f"{BASE}{path}?{urllib.parse.urlencode(params)}"
     entry = {"name": name, "url": url, "key_present": bool(key)}
+    for attempt in range(3):
+        entry = _request(entry, url, key)
+        if entry.get("status") != 429:
+            return entry
+        wait = int(entry.get("headers", {}).get("Retry-After", "60")) + 2
+        print(f"  rate limited, waiting {wait}s")
+        time.sleep(wait)
+    return entry
+
+
+def _request(entry, url, key):
+    entry = {k: entry[k] for k in ("name", "url", "key_present")}
     req = urllib.request.Request(url, headers={
         "Ocp-Apim-Subscription-Key": key,
         "Accept": "application/json",
@@ -111,7 +121,7 @@ def main():
                      "error": "redacted: response or error contained a key"}
         print(f"{name:40s} status={entry.get('status')} rows={entry.get('n_rows')}")
         results.append(entry)
-        time.sleep(1)
+        time.sleep(13)  # the API allows only a few calls per minute
     REPORT.parent.mkdir(parents=True, exist_ok=True)
     REPORT.write_text(json.dumps({
         "run_at_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
