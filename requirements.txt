@@ -1,0 +1,2 @@
+# The ingestion uses only the Python standard library.
+# Transformation dependencies are added in the next step.
