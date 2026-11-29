@@ -1,12 +1,12 @@
 {
-  "run_at_utc": "2026-11-28T14:15:12+00:00",
+  "run_at_utc": "2026-11-29T16:01:24+00:00",
   "results": [
     {
       "name": "fx_virement_2026-11-20",
       "url": "https://api.centralbankofmorocco.ma/cours/Version1/api/CoursVirement?date=2026-11-20T17%3A00%3A00",
       "key_present": true,
       "status": 200,
-      "seconds": 0.73,
+      "seconds": 0.96,
       "headers": {
         "Content-Type": "application/json; charset=utf-8"
       },
@@ -37,7 +37,7 @@
       "url": "https://api.centralbankofmorocco.ma/cours/Version1/api/CoursVirement?date=2024-01-02T17%3A00%3A00",
       "key_present": true,
       "status": 200,
-      "seconds": 0.62,
+      "seconds": 0.67,
       "headers": {
         "Content-Type": "application/json; charset=utf-8"
       },
@@ -68,7 +68,7 @@
       "url": "https://api.centralbankofmorocco.ma/cours/Version1/api/CoursVirement?date=2023-12-29T17%3A00%3A00",
       "key_present": true,
       "status": 200,
-      "seconds": 0.68,
+      "seconds": 0.62,
       "headers": {
         "Content-Type": "application/json; charset=utf-8"
       },
@@ -99,7 +99,7 @@
       "url": "https://api.centralbankofmorocco.ma/cours/Version1/api/CoursVirement?date=2020-03-10T17%3A00%3A00",
       "key_present": true,
       "status": 200,
-      "seconds": 0.6,
+      "seconds": 0.63,
       "headers": {
         "Content-Type": "application/json; charset=utf-8"
       },
@@ -126,11 +126,234 @@
       ]
     },
     {
-      "name": "fx_virement_2015-01-05",
-      "url": "https://api.centralbankofmorocco.ma/cours/Version1/api/CoursVirement?date=2015-01-05T17%3A00%3A00",
+      "name": "fx_virement_2019-01-02",
+      "url": "https://api.centralbankofmorocco.ma/cours/Version1/api/CoursVirement?date=2019-01-02T17%3A00%3A00",
       "key_present": true,
       "status": 200,
-      "seconds": 0.64,
+      "seconds": 0.62,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8"
+      },
+      "n_rows": 30,
+      "fields": [
+        "date",
+        "libDevise",
+        "moyen",
+        "uniteDevise"
+      ],
+      "sample": [
+        {
+          "date": "2019-01-02T12:30:00",
+          "libDevise": "USD",
+          "moyen": 9.5764,
+          "uniteDevise": 1
+        },
+        {
+          "date": "2019-01-02T12:30:00",
+          "libDevise": "EUR",
+          "moyen": 10.943,
+          "uniteDevise": 1
+        }
+      ]
+    },
+    {
+      "name": "fx_virement_2018-01-02",
+      "url": "https://api.centralbankofmorocco.ma/cours/Version1/api/CoursVirement?date=2018-01-02T17%3A00%3A00",
+      "key_present": true,
+      "status": 200,
+      "seconds": 0.62,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8"
+      },
+      "n_rows": 16,
+      "fields": [
+        "achat",
+        "date",
+        "libDevise",
+        "uniteDevise",
+        "vente"
+      ],
+      "sample": [
+        {
+          "vente": 11.243,
+          "achat": 11.176,
+          "date": "2018-01-02T14:00:00",
+          "libDevise": "EUR",
+          "uniteDevise": 1
+        },
+        {
+          "vente": 9.3261,
+          "achat": 9.2704,
+          "date": "2018-01-02T14:00:00",
+          "libDevise": "USD",
+          "uniteDevise": 1
+        }
+      ]
+    },
+    {
+      "name": "fx_virement_2017-01-03",
+      "url": "https://api.centralbankofmorocco.ma/cours/Version1/api/CoursVirement?date=2017-01-03T17%3A00%3A00",
+      "key_present": true,
+      "status": 200,
+      "seconds": 0.62,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8"
+      },
+      "n_rows": 16,
+      "fields": [
+        "achat",
+        "date",
+        "libDevise",
+        "uniteDevise",
+        "vente"
+      ],
+      "sample": [
+        {
+          "vente": 10.215,
+          "achat": 10.154,
+          "date": "2017-01-03T14:00:00",
+          "libDevise": "USD",
+          "uniteDevise": 1
+        },
+        {
+          "vente": 10.614,
+          "achat": 10.551,
+          "date": "2017-01-03T14:00:00",
+          "libDevise": "EUR",
+          "uniteDevise": 1
+        }
+      ]
+    },
+    {
+      "name": "fx_virement_2016-01-04",
+      "url": "https://api.centralbankofmorocco.ma/cours/Version1/api/CoursVirement?date=2016-01-04T17%3A00%3A00",
+      "key_present": true,
+      "status": 200,
+      "seconds": 0.63,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8"
+      },
+      "n_rows": 16,
+      "fields": [
+        "achat",
+        "date",
+        "libDevise",
+        "uniteDevise",
+        "vente"
+      ],
+      "sample": [
+        {
+          "vente": 9.952,
+          "achat": 9.8926,
+          "date": "2016-01-04T14:00:00",
+          "libDevise": "USD",
+          "uniteDevise": 1
+        },
+        {
+          "vente": 10.8,
+          "achat": 10.735,
+          "date": "2016-01-04T14:00:00",
+          "libDevise": "EUR",
+          "uniteDevise": 1
+        }
+      ]
+    },
+    {
+      "name": "fx_virement_2015-01-06",
+      "url": "https://api.centralbankofmorocco.ma/cours/Version1/api/CoursVirement?date=2015-01-06T17%3A00%3A00",
+      "key_present": true,
+      "status": 200,
+      "seconds": 0.62,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8"
+      },
+      "n_rows": 16,
+      "fields": [
+        "achat",
+        "date",
+        "libDevise",
+        "uniteDevise",
+        "vente"
+      ],
+      "sample": [
+        {
+          "vente": 9.2071,
+          "achat": 9.1521,
+          "date": "2015-01-06T14:00:00",
+          "libDevise": "USD",
+          "uniteDevise": 1
+        },
+        {
+          "vente": 10.962,
+          "achat": 10.896,
+          "date": "2015-01-06T14:00:00",
+          "libDevise": "EUR",
+          "uniteDevise": 1
+        }
+      ]
+    },
+    {
+      "name": "fx_virement_dateonly_2026-11-20",
+      "url": "https://api.centralbankofmorocco.ma/cours/Version1/api/CoursVirement?date=2026-11-20",
+      "key_present": true,
+      "status": 200,
+      "seconds": 0.62,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8"
+      },
+      "n_rows": 30,
+      "fields": [
+        "date",
+        "libDevise",
+        "moyen",
+        "uniteDevise"
+      ],
+      "sample": [
+        {
+          "date": "2026-11-20T12:30:00",
+          "libDevise": "EUR",
+          "moyen": 10.9533,
+          "uniteDevise": 1
+        },
+        {
+          "date": "2026-11-20T12:30:00",
+          "libDevise": "USD",
+          "moyen": 9.9811,
+          "uniteDevise": 1
+        }
+      ]
+    },
+    {
+      "name": "fx_virement_eur_2026-11-20",
+      "url": "https://api.centralbankofmorocco.ma/cours/Version1/api/CoursVirement?libDevise=EUR&date=2026-11-20T17%3A00%3A00",
+      "key_present": true,
+      "status": 200,
+      "seconds": 0.62,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8"
+      },
+      "n_rows": 1,
+      "fields": [
+        "date",
+        "libDevise",
+        "moyen",
+        "uniteDevise"
+      ],
+      "sample": [
+        {
+          "date": "2026-11-20T12:30:00",
+          "libDevise": "EUR",
+          "moyen": 10.9533,
+          "uniteDevise": 1
+        }
+      ]
+    },
+    {
+      "name": "curve_2026-11-20",
+      "url": "https://api.centralbankofmorocco.ma/mo/Version1/api/CourbeBDT?dateCourbe=2026-11-20",
+      "key_present": true,
+      "status": 200,
+      "seconds": 2.37,
       "headers": {
         "Content-Type": "application/json; charset=utf-8"
       },
@@ -139,295 +362,259 @@
       "sample": []
     },
     {
-      "name": "fx_virement_2010-01-04",
-      "url": "https://api.centralbankofmorocco.ma/cours/Version1/api/CoursVirement?date=2010-01-04T17%3A00%3A00",
-      "key_present": true,
-      "status": 429,
-      "seconds": 0.55,
-      "headers": {
-        "Content-Type": "application/json",
-        "Retry-After": "52"
-      },
-      "n_rows": 1,
-      "fields": [
-        "message",
-        "statusCode"
-      ],
-      "sample": [
-        {
-          "statusCode": 429,
-          "message": "Rate limit is exceeded. Try again in 52 seconds."
-        }
-      ],
-      "body_start": "{ \"statusCode\": 429, \"message\": \"Rate limit is exceeded. Try again in 52 seconds.\" }"
-    },
-    {
-      "name": "fx_virement_2005-01-03",
-      "url": "https://api.centralbankofmorocco.ma/cours/Version1/api/CoursVirement?date=2005-01-03T17%3A00%3A00",
-      "key_present": true,
-      "status": 429,
-      "seconds": 0.59,
-      "headers": {
-        "Content-Type": "application/json",
-        "Retry-After": "51"
-      },
-      "n_rows": 1,
-      "fields": [
-        "message",
-        "statusCode"
-      ],
-      "sample": [
-        {
-          "statusCode": 429,
-          "message": "Rate limit is exceeded. Try again in 51 seconds."
-        }
-      ],
-      "body_start": "{ \"statusCode\": 429, \"message\": \"Rate limit is exceeded. Try again in 51 seconds.\" }"
-    },
-    {
-      "name": "fx_virement_dateonly_2026-11-20",
-      "url": "https://api.centralbankofmorocco.ma/cours/Version1/api/CoursVirement?date=2026-11-20",
-      "key_present": true,
-      "status": 429,
-      "seconds": 0.71,
-      "headers": {
-        "Content-Type": "application/json",
-        "Retry-After": "49"
-      },
-      "n_rows": 1,
-      "fields": [
-        "message",
-        "statusCode"
-      ],
-      "sample": [
-        {
-          "statusCode": 429,
-          "message": "Rate limit is exceeded. Try again in 49 seconds."
-        }
-      ],
-      "body_start": "{ \"statusCode\": 429, \"message\": \"Rate limit is exceeded. Try again in 49 seconds.\" }"
-    },
-    {
-      "name": "fx_virement_eur_2026-11-20",
-      "url": "https://api.centralbankofmorocco.ma/cours/Version1/api/CoursVirement?libDevise=EUR&date=2026-11-20T17%3A00%3A00",
-      "key_present": true,
-      "status": 429,
-      "seconds": 0.57,
-      "headers": {
-        "Content-Type": "application/json",
-        "Retry-After": "48"
-      },
-      "n_rows": 1,
-      "fields": [
-        "message",
-        "statusCode"
-      ],
-      "sample": [
-        {
-          "statusCode": 429,
-          "message": "Rate limit is exceeded. Try again in 48 seconds."
-        }
-      ],
-      "body_start": "{ \"statusCode\": 429, \"message\": \"Rate limit is exceeded. Try again in 48 seconds.\" }"
-    },
-    {
-      "name": "fx_bbe_2026-11-20",
-      "url": "https://api.centralbankofmorocco.ma/cours/Version1/api/CoursBBE?date=2026-11-20T17%3A00%3A00",
-      "key_present": true,
-      "status": 429,
-      "seconds": 0.56,
-      "headers": {
-        "Content-Type": "application/json",
-        "Retry-After": "46"
-      },
-      "n_rows": 1,
-      "fields": [
-        "message",
-        "statusCode"
-      ],
-      "sample": [
-        {
-          "statusCode": 429,
-          "message": "Rate limit is exceeded. Try again in 46 seconds."
-        }
-      ],
-      "body_start": "{ \"statusCode\": 429, \"message\": \"Rate limit is exceeded. Try again in 46 seconds.\" }"
-    },
-    {
-      "name": "curve_2026-11-20",
-      "url": "https://api.centralbankofmorocco.ma/mo/Version1/api/CourbeBDT?dateCourbe=2026-11-20",
-      "key_present": true,
-      "status": 401,
-      "seconds": 0.58,
-      "headers": {
-        "Content-Type": "application/json"
-      },
-      "n_rows": 1,
-      "fields": [
-        "message",
-        "statusCode"
-      ],
-      "sample": [
-        {
-          "statusCode": 401,
-          "message": "Access denied due to invalid subscription key. Make sure to provide a valid key for an active subscription."
-        }
-      ],
-      "body_start": "{ \"statusCode\": 401, \"message\": \"Access denied due to invalid subscription key. Make sure to provide a valid key for an active subscription.\" }"
-    },
-    {
       "name": "curve_2024-01-02",
       "url": "https://api.centralbankofmorocco.ma/mo/Version1/api/CourbeBDT?dateCourbe=2024-01-02",
       "key_present": true,
-      "status": 401,
-      "seconds": 0.55,
+      "status": 200,
+      "seconds": 2.56,
       "headers": {
-        "Content-Type": "application/json"
+        "Content-Type": "application/json; charset=utf-8"
       },
-      "n_rows": 1,
-      "fields": [
-        "message",
-        "statusCode"
-      ],
-      "sample": [
-        {
-          "statusCode": 401,
-          "message": "Access denied due to invalid subscription key. Make sure to provide a valid key for an active subscription."
-        }
-      ],
-      "body_start": "{ \"statusCode\": 401, \"message\": \"Access denied due to invalid subscription key. Make sure to provide a valid key for an active subscription.\" }"
+      "n_rows": 0,
+      "fields": [],
+      "sample": []
     },
     {
       "name": "curve_2020-03-10",
       "url": "https://api.centralbankofmorocco.ma/mo/Version1/api/CourbeBDT?dateCourbe=2020-03-10",
       "key_present": true,
-      "status": 401,
-      "seconds": 0.56,
+      "status": 200,
+      "seconds": 0.72,
       "headers": {
-        "Content-Type": "application/json"
+        "Content-Type": "application/json; charset=utf-8"
       },
-      "n_rows": 1,
+      "n_rows": 16,
       "fields": [
-        "message",
-        "statusCode"
+        "dateCourbe",
+        "dateEcheance",
+        "dateValeur",
+        "tmp",
+        "volume"
       ],
       "sample": [
         {
-          "statusCode": 401,
-          "message": "Access denied due to invalid subscription key. Make sure to provide a valid key for an active subscription."
+          "dateEcheance": "2050-02-14",
+          "dateValeur": "2020-03-04",
+          "dateCourbe": "2020-03-10",
+          "tmp": 3.79,
+          "volume": 30.68
+        },
+        {
+          "dateEcheance": "2020-10-17",
+          "dateValeur": "2020-03-09",
+          "dateCourbe": "2020-03-10",
+          "tmp": 2.354,
+          "volume": 135.0
+        },
+        {
+          "dateEcheance": "2021-04-19",
+          "dateValeur": "2020-03-09",
+          "dateCourbe": "2020-03-10",
+          "tmp": 2.385,
+          "volume": 112.99
         }
-      ],
-      "body_start": "{ \"statusCode\": 401, \"message\": \"Access denied due to invalid subscription key. Make sure to provide a valid key for an active subscription.\" }"
+      ]
     },
     {
       "name": "curve_2015-01-05",
       "url": "https://api.centralbankofmorocco.ma/mo/Version1/api/CourbeBDT?dateCourbe=2015-01-05",
       "key_present": true,
-      "status": 401,
-      "seconds": 0.56,
+      "status": 200,
+      "seconds": 0.62,
       "headers": {
-        "Content-Type": "application/json"
+        "Content-Type": "application/json; charset=utf-8"
       },
-      "n_rows": 1,
-      "fields": [
-        "message",
-        "statusCode"
-      ],
-      "sample": [
-        {
-          "statusCode": 401,
-          "message": "Access denied due to invalid subscription key. Make sure to provide a valid key for an active subscription."
-        }
-      ],
-      "body_start": "{ \"statusCode\": 401, \"message\": \"Access denied due to invalid subscription key. Make sure to provide a valid key for an active subscription.\" }"
+      "n_rows": 0,
+      "fields": [],
+      "sample": []
     },
     {
       "name": "curve_2010-01-04",
       "url": "https://api.centralbankofmorocco.ma/mo/Version1/api/CourbeBDT?dateCourbe=2010-01-04",
       "key_present": true,
-      "status": 401,
-      "seconds": 0.56,
+      "status": 200,
+      "seconds": 0.79,
       "headers": {
-        "Content-Type": "application/json"
+        "Content-Type": "application/json; charset=utf-8"
       },
-      "n_rows": 1,
+      "n_rows": 13,
       "fields": [
-        "message",
-        "statusCode"
+        "dateCourbe",
+        "dateEcheance",
+        "dateValeur",
+        "tmp",
+        "volume"
       ],
       "sample": [
         {
-          "statusCode": 401,
-          "message": "Access denied due to invalid subscription key. Make sure to provide a valid key for an active subscription."
+          "dateEcheance": "2036-12-04",
+          "dateValeur": "2010-01-04",
+          "dateCourbe": "2010-01-04",
+          "tmp": 4.51,
+          "volume": 28.56
+        },
+        {
+          "dateEcheance": "2011-04-16",
+          "dateValeur": "2009-12-31",
+          "dateCourbe": "2010-01-04",
+          "tmp": 3.443,
+          "volume": 21.66
+        },
+        {
+          "dateEcheance": "2010-03-15",
+          "dateValeur": "2009-12-29",
+          "dateCourbe": "2010-01-04",
+          "tmp": 3.316,
+          "volume": 246.87
         }
-      ],
-      "body_start": "{ \"statusCode\": 401, \"message\": \"Access denied due to invalid subscription key. Make sure to provide a valid key for an active subscription.\" }"
+      ]
     },
     {
       "name": "policy_ops_2020_2026",
       "url": "https://api.centralbankofmorocco.ma/adju/Version1/api/GenTELADJ?dateAdjudicationDu=2020-01-01&dateAdjudicationAu=2026-11-20",
       "key_present": true,
-      "status": 401,
-      "seconds": 0.58,
+      "status": 200,
+      "seconds": 17.79,
       "headers": {
-        "Content-Type": "application/json"
+        "Content-Type": "application/json; charset=utf-8"
       },
-      "n_rows": 1,
+      "n_rows": 388,
       "fields": [
-        "message",
-        "statusCode"
+        "dateAdjudication",
+        "dateEcheance",
+        "dateValeur",
+        "instrument",
+        "mntDemande",
+        "mntServi",
+        "taux"
       ],
       "sample": [
         {
-          "statusCode": 401,
-          "message": "Access denied due to invalid subscription key. Make sure to provide a valid key for an active subscription."
+          "dateAdjudication": "2020-04-03",
+          "dateValeur": "2020-04-03",
+          "dateEcheance": "2020-04-09",
+          "instrument": "opérations de réglage fin",
+          "mntDemande": 7230.0,
+          "mntServi": 7230.0,
+          "taux": 2.0
+        },
+        {
+          "dateAdjudication": "2020-03-17",
+          "dateValeur": "2020-03-17",
+          "dateEcheance": "2020-03-19",
+          "instrument": "opérations de réglage fin",
+          "mntDemande": 17700.0,
+          "mntServi": 17700.0,
+          "taux": 2.25
+        },
+        {
+          "dateAdjudication": "2020-04-22",
+          "dateValeur": "2020-04-22",
+          "dateEcheance": "2020-04-23",
+          "instrument": "avance à 24h",
+          "mntDemande": 1000.0,
+          "mntServi": 1000.0,
+          "taux": 3.0
         }
-      ],
-      "body_start": "{ \"statusCode\": 401, \"message\": \"Access denied due to invalid subscription key. Make sure to provide a valid key for an active subscription.\" }"
+      ]
     },
     {
       "name": "policy_ops_2010_2012",
       "url": "https://api.centralbankofmorocco.ma/adju/Version1/api/GenTELADJ?dateAdjudicationDu=2010-01-01&dateAdjudicationAu=2012-12-31",
       "key_present": true,
-      "status": 401,
-      "seconds": 0.56,
+      "status": 200,
+      "seconds": 0.85,
       "headers": {
-        "Content-Type": "application/json"
+        "Content-Type": "application/json; charset=utf-8"
       },
-      "n_rows": 1,
+      "n_rows": 211,
       "fields": [
-        "message",
-        "statusCode"
+        "dateAdjudication",
+        "dateEcheance",
+        "dateValeur",
+        "instrument",
+        "mntDemande",
+        "mntServi",
+        "taux"
       ],
       "sample": [
         {
-          "statusCode": 401,
-          "message": "Access denied due to invalid subscription key. Make sure to provide a valid key for an active subscription."
+          "dateAdjudication": "2011-06-22",
+          "dateValeur": "2011-06-22",
+          "dateEcheance": "2011-06-23",
+          "instrument": "avance à 24h",
+          "mntDemande": 2530.0,
+          "mntServi": 2000.0,
+          "taux": 4.25
+        },
+        {
+          "dateAdjudication": "2012-11-29",
+          "dateValeur": "2012-11-29",
+          "dateEcheance": "2012-11-30",
+          "instrument": "avance à 24h",
+          "mntDemande": 2020.0,
+          "mntServi": 2020.0,
+          "taux": 4.0
+        },
+        {
+          "dateAdjudication": "2012-08-28",
+          "dateValeur": "2012-08-28",
+          "dateEcheance": "2012-08-29",
+          "instrument": "avance à 24h",
+          "mntDemande": 1410.0,
+          "mntServi": 1410.0,
+          "taux": 4.0
         }
-      ],
-      "body_start": "{ \"statusCode\": 401, \"message\": \"Access denied due to invalid subscription key. Make sure to provide a valid key for an active subscription.\" }"
+      ]
     },
     {
       "name": "policy_ops_7d_2024",
       "url": "https://api.centralbankofmorocco.ma/adju/Version1/api/GenTELADJ?dateAdjudicationDu=2024-01-01&dateAdjudicationAu=2024-12-31&instrument=AVANCES7J",
       "key_present": true,
-      "status": 401,
-      "seconds": 0.56,
+      "status": 200,
+      "seconds": 3.13,
       "headers": {
-        "Content-Type": "application/json"
+        "Content-Type": "application/json; charset=utf-8"
       },
-      "n_rows": 1,
+      "n_rows": 54,
       "fields": [
-        "message",
-        "statusCode"
+        "dateAdjudication",
+        "dateEcheance",
+        "dateValeur",
+        "instrument",
+        "mntDemande",
+        "mntServi",
+        "taux"
       ],
       "sample": [
         {
-          "statusCode": 401,
-          "message": "Access denied due to invalid subscription key. Make sure to provide a valid key for an active subscription."
+          "dateAdjudication": "2024-01-03",
+          "dateValeur": "2024-01-04",
+          "dateEcheance": "2024-01-12",
+          "instrument": "avances à 7 jours",
+          "mntDemande": 52950.0,
+          "mntServi": 52950.0,
+          "taux": 3.0
+        },
+        {
+          "dateAdjudication": "2024-01-10",
+          "dateValeur": "2024-01-12",
+          "dateEcheance": "2024-01-18",
+          "instrument": "avances à 7 jours",
+          "mntDemande": 45360.0,
+          "mntServi": 45360.0,
+          "taux": 3.0
+        },
+        {
+          "dateAdjudication": "2024-01-17",
+          "dateValeur": "2024-01-18",
+          "dateEcheance": "2024-01-25",
+          "instrument": "avances à 7 jours",
+          "mntDemande": 51790.0,
+          "mntServi": 51790.0,
+          "taux": 3.0
         }
-      ],
-      "body_start": "{ \"statusCode\": 401, \"message\": \"Access denied due to invalid subscription key. Make sure to provide a valid key for an active subscription.\" }"
+      ]
     }
   ]
 }
