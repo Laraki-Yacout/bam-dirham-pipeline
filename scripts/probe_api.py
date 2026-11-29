@@ -103,7 +103,7 @@ def _request(entry, url, key):
     rows = data if isinstance(data, list) else ([data] if data else [])
     entry["n_rows"] = len(rows)
     entry["fields"] = sorted({k for r in rows if isinstance(r, dict) for k in r})
-    entry["sample"] = sample(name, rows)
+    entry["sample"] = sample(entry["name"], rows)
     if entry["status"] != 200:
         entry["body_start"] = body[:300]
     return entry
