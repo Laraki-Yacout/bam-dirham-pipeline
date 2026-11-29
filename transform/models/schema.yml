@@ -1,0 +1,51 @@
+version: 2
+
+seeds:
+  - name: exchange_regimes
+    description: Exchange-rate regimes of the dirham and their band half-width.
+
+models:
+  - name: stg_fx_rates
+    columns:
+      - name: rate_date
+        tests: [not_null]
+      - name: mad_per_unit
+        tests: [not_null]
+  - name: stg_curve_points
+    columns:
+      - name: curve_date
+        tests: [not_null]
+  - name: stg_policy_operations
+    columns:
+      - name: auction_date
+        tests: [not_null]
+  - name: int_fx_daily
+    columns:
+      - name: rate_date
+        tests: [unique, not_null]
+  - name: int_band_calibration
+    columns:
+      - name: fit
+        tests: [unique]
+  - name: int_curve_tenors
+    columns:
+      - name: yield_pct
+        tests: [not_null]
+  - name: fct_band_position_daily
+    description: Daily position of the dirham in its fluctuation band (model-based).
+    columns:
+      - name: rate_date
+        tests: [unique, not_null]
+      - name: regime
+        tests:
+          - accepted_values:
+              arguments:
+                values: ['band_2_5', 'band_5']
+  - name: fct_fx_monthly
+    columns:
+      - name: month
+        tests: [unique, not_null]
+  - name: fct_rates_monthly
+    columns:
+      - name: month
+        tests: [unique, not_null]

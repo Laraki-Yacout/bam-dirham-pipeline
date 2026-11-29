@@ -1,7 +1,8 @@
 name: Ingest Bank Al-Maghrib data
 
 # Raw API answers stay in the private Actions cache (not in the public repo).
-# Only coverage counts are committed, in status/.
+# Committed by the bot: coverage counts (status/), computed or aggregated
+# tables (exports/) and the README charts (docs/charts/).
 
 on:
   schedule:
@@ -29,6 +30,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+          cache: pip
 
       - name: Restore raw data from cache
         uses: actions/cache/restore@v4
@@ -58,13 +60,18 @@ jobs:
           path: data/raw
           key: raw-data-${{ github.run_id }}-${{ github.run_attempt }}
 
-      - name: Commit coverage status
+      - name: Transform, export and draw charts
+        run: |
+          pip install -r requirements.txt
+          python scripts/run_pipeline.py --skip-ingest
+
+      - name: Commit status, exports and charts
         if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git add status/ || true
+          for d in status exports docs/charts; do [ -d "$d" ] && git add "$d"; done
           git diff --cached --quiet && exit 0
-          git commit -m "Update ingestion status"
+          git commit -m "Update data exports"
           git pull --rebase
           git push

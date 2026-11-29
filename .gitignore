@@ -6,6 +6,7 @@ __pycache__/
 
 # Data and build outputs
 data/raw/
+data/sample/
 *.duckdb
 *.duckdb.wal
 transform/target/
@@ -19,3 +20,4 @@ powerbi/**/.pbi/localSettings.json
 # OS
 .DS_Store
 Thumbs.db
+transform/.user.yml
