@@ -1,0 +1,4 @@
+fit,n_observations,first_date,last_date,alpha,beta,r2,implied_r_usd,implied_r_eur,is_selected
+all,39,2019-04-02,2026-05-17,0.0391982,0.0567455,0.997313,10.2045,10.5735,False
+band_2_5pct,1,2019-04-02,2019-04-02,,,,,,False
+band_5pct,38,2020-09-28,2026-05-17,0.0391934,0.0567551,0.997455,10.2058,10.5717,True

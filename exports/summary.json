@@ -1,0 +1,229 @@
+{
+  "generated_on": "2026-11-30",
+  "calibration": {
+    "fit_used": "band_5pct",
+    "n_official_observations": 38,
+    "r2": 0.99745,
+    "implied_r_usd": 10.2058,
+    "implied_r_eur": 10.5717,
+    "mean_abs_error_central_pct": 0.1194,
+    "max_abs_error_central_pct": 0.4617,
+    "other_fits": {
+      "band_2_5pct": {
+        "n": 1,
+        "implied_r_usd": null,
+        "implied_r_eur": null
+      },
+      "all": {
+        "n": 39,
+        "implied_r_usd": 10.2045,
+        "implied_r_eur": 10.5735
+      }
+    }
+  },
+  "band_position": {
+    "last_date": "2026-11-27",
+    "last_position": 0.343,
+    "last_deviation_pct": 1.717,
+    "since_2020_min_position": -0.993,
+    "since_2020_max_position": 0.992,
+    "since_2020_share_days_outer_quarter": 0.2396,
+    "per_year": {
+      "2018": {
+        "avg": -0.115,
+        "min": -0.594,
+        "max": 0.182
+      },
+      "2019": {
+        "avg": -0.474,
+        "min": -0.841,
+        "max": -0.144
+      },
+      "2020": {
+        "avg": -0.359,
+        "min": -0.943,
+        "max": 0.714
+      },
+      "2021": {
+        "avg": -0.876,
+        "min": -0.989,
+        "max": -0.595
+      },
+      "2022": {
+        "avg": 0.104,
+        "min": -0.859,
+        "max": 0.992
+      },
+      "2023": {
+        "avg": 0.381,
+        "min": -0.316,
+        "max": 0.866
+      },
+      "2024": {
+        "avg": 0.004,
+        "min": -0.316,
+        "max": 0.428
+      },
+      "2025": {
+        "avg": -0.69,
+        "min": -0.993,
+        "max": -0.186
+      },
+      "2026": {
+        "avg": -0.358,
+        "min": -0.718,
+        "max": 0.547
+      }
+    }
+  },
+  "reform_2024_volatility": {
+    "measure": "sd of the daily change in the dirham's deviation from its central rate (pp)",
+    "main_12_months": {
+      "months": 12,
+      "n_before": 240,
+      "n_after": 242,
+      "sd_before": 0.25477,
+      "sd_after": 0.16342,
+      "ratio": 0.641,
+      "p_value": 0.0
+    },
+    "robustness": {
+      "window_6_months": {
+        "months": 6,
+        "n_before": 120,
+        "n_after": 121,
+        "sd_before": 0.29042,
+        "sd_after": 0.17239,
+        "ratio": 0.594,
+        "p_value": 5e-05
+      },
+      "window_24_months": {
+        "months": 24,
+        "n_before": 491,
+        "n_after": 478,
+        "sd_before": 0.3108,
+        "sd_after": 0.1502,
+        "ratio": 0.483,
+        "p_value": 0.0
+      },
+      "skip_first_month": {
+        "months": 12,
+        "n_before": 240,
+        "n_after": 220,
+        "sd_before": 0.25477,
+        "sd_after": 0.16334,
+        "ratio": 0.641,
+        "p_value": 0.0
+      },
+      "eur_mad_returns": {
+        "months": 12,
+        "n_before": 240,
+        "n_after": 242,
+        "sd_before": 0.33206,
+        "sd_after": 0.22238,
+        "ratio": 0.67,
+        "p_value": 0.0
+      },
+      "usd_mad_returns": {
+        "months": 12,
+        "n_before": 240,
+        "n_after": 242,
+        "sd_before": 0.3596,
+        "sd_after": 0.24358,
+        "ratio": 0.677,
+        "p_value": 0.0
+      },
+      "control_eur_usd_returns": {
+        "months": 12,
+        "n_before": 240,
+        "n_after": 242,
+        "sd_before": 0.47811,
+        "sd_after": 0.33431,
+        "ratio": 0.699,
+        "p_value": 1e-05
+      },
+      "placebo_2023_01_02": {
+        "months": 12,
+        "n_before": 251,
+        "n_after": 240,
+        "sd_before": 0.35527,
+        "sd_after": 0.25477,
+        "ratio": 0.717,
+        "p_value": 0.14653
+      },
+      "placebo_2022_01_03": {
+        "months": 12,
+        "n_before": 216,
+        "n_after": 252,
+        "sd_before": 0.09952,
+        "sd_after": 0.35456,
+        "ratio": 3.563,
+        "p_value": 0.0
+      }
+    },
+    "ratio_net_of_eur_usd": 0.917
+  },
+  "rates": {
+    "policy_changes": 9,
+    "decisions": [
+      {
+        "date": "2016-03-23",
+        "from": 2.5,
+        "to": 2.25,
+        "bp": -25
+      },
+      {
+        "date": "2020-03-18",
+        "from": 2.25,
+        "to": 2.0,
+        "bp": -25
+      },
+      {
+        "date": "2020-06-17",
+        "from": 2.0,
+        "to": 1.5,
+        "bp": -50
+      },
+      {
+        "date": "2022-10-12",
+        "from": 1.5,
+        "to": 2.0,
+        "bp": 50
+      },
+      {
+        "date": "2022-12-21",
+        "from": 2.0,
+        "to": 2.5,
+        "bp": 50
+      },
+      {
+        "date": "2023-03-22",
+        "from": 2.5,
+        "to": 3.0,
+        "bp": 50
+      },
+      {
+        "date": "2024-06-26",
+        "from": 3.0,
+        "to": 2.75,
+        "bp": -25
+      },
+      {
+        "date": "2024-12-18",
+        "from": 2.75,
+        "to": 2.5,
+        "bp": -25
+      },
+      {
+        "date": "2025-12-24",
+        "from": 2.5,
+        "to": 2.25,
+        "bp": -25
+      }
+    ],
+    "corr_3m_yield_policy_rate_monthly": 0.918,
+    "avg_spread_3m_policy_pp": 0.009,
+    "last_month": "2026-11-01",
+    "last_slope_10y_3m_pp": 1.517
+  }
+}
