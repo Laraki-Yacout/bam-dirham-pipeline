@@ -1,5 +1,5 @@
 {
-  "generated_on": "2026-12-02",
+  "generated_on": "2026-12-03",
   "calibration": {
     "fit_used": "band_5pct",
     "n_official_observations": 42,
@@ -22,12 +22,12 @@
     }
   },
   "band_position": {
-    "last_date": "2026-12-01",
-    "last_position": 0.343,
-    "last_deviation_pct": 1.715,
+    "last_date": "2026-12-02",
+    "last_position": 0.354,
+    "last_deviation_pct": 1.77,
     "since_2020_min_position": -0.995,
     "since_2020_max_position": 0.989,
-    "since_2020_share_days_outer_quarter": 0.2406,
+    "since_2020_share_days_outer_quarter": 0.2404,
     "per_year": {
       "2018": {
         "avg": -0.119,
@@ -70,7 +70,7 @@
         "max": -0.189
       },
       "2026": {
-        "avg": -0.353,
+        "avg": -0.35,
         "min": -0.72,
         "max": 0.544
       }
@@ -223,7 +223,7 @@
     ],
     "corr_3m_yield_policy_rate_monthly": 0.929,
     "avg_spread_3m_policy_pp": 0.007,
-    "last_month": "2026-11-01",
-    "last_slope_10y_3m_pp": 1.517
+    "last_month": "2026-12-01",
+    "last_slope_10y_3m_pp": null
   }
 }
