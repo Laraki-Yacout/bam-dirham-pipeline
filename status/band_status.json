@@ -1,1 +1,1 @@
-{"today_error": "HTTPError", "today": "not found", "archive_snapshots_listed": 76, "archive_tried": 31, "archive_parsed": 0, "archive_unparsed": 31, "observations": 47, "observations_per_year": {"2019": 1, "2020": 5, "2021": 7, "2022": 8, "2023": 7, "2024": 6, "2025": 8, "2026": 5}}
+{"today": "saved", "cdx_error": "URLError", "archive_snapshots_listed": 0, "archive_tried": 0, "archive_parsed": 0, "archive_unparsed": 0, "observations": 48, "observations_per_year": {"2019": 1, "2020": 5, "2021": 7, "2022": 8, "2023": 7, "2024": 6, "2025": 8, "2026": 6}}

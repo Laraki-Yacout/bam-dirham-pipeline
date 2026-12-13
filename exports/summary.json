@@ -2,12 +2,12 @@
   "generated_on": "2026-12-13",
   "calibration": {
     "fit_used": "band_5pct",
-    "n_official_observations": 44,
-    "r2": 0.98961,
-    "implied_r_usd": 9.9832,
-    "implied_r_eur": 10.7279,
-    "mean_abs_error_central_pct": 0.159,
-    "max_abs_error_central_pct": 1.5594,
+    "n_official_observations": 45,
+    "r2": 0.98972,
+    "implied_r_usd": 9.9802,
+    "implied_r_eur": 10.7298,
+    "mean_abs_error_central_pct": 0.1561,
+    "max_abs_error_central_pct": 1.5595,
     "other_fits": {
       "band_2_5pct": {
         "n": 1,
@@ -15,19 +15,19 @@
         "implied_r_eur": null
       },
       "all": {
-        "n": 45,
-        "implied_r_usd": 9.9826,
-        "implied_r_eur": 10.729
+        "n": 46,
+        "implied_r_usd": 9.9793,
+        "implied_r_eur": 10.7312
       }
     }
   },
   "band_position": {
     "last_date": "2026-12-11",
     "last_position": 0.476,
-    "last_deviation_pct": 2.38,
+    "last_deviation_pct": 2.381,
     "since_2020_min_position": -1.009,
     "since_2020_max_position": 0.996,
-    "since_2020_share_days_outer_quarter": 0.2489,
+    "since_2020_share_days_outer_quarter": 0.2482,
     "per_year": {
       "2018": {
         "avg": -0.154,
@@ -40,7 +40,7 @@
         "max": -0.171
       },
       "2020": {
-        "avg": -0.373,
+        "avg": -0.372,
         "min": -0.954,
         "max": 0.71
       },
@@ -56,12 +56,12 @@
       },
       "2023": {
         "avg": 0.377,
-        "min": -0.321,
+        "min": -0.32,
         "max": 0.864
       },
       "2024": {
         "avg": -0.0,
-        "min": -0.316,
+        "min": -0.315,
         "max": 0.424
       },
       "2025": {
@@ -92,7 +92,7 @@
         "months": 6,
         "n_before": 120,
         "n_after": 121,
-        "sd_before": 0.28985,
+        "sd_before": 0.28984,
         "sd_after": 0.17177,
         "ratio": 0.593,
         "p_value": 5e-05
@@ -102,7 +102,7 @@
         "n_before": 491,
         "n_after": 478,
         "sd_before": 0.31025,
-        "sd_after": 0.14973,
+        "sd_after": 0.14972,
         "ratio": 0.483,
         "p_value": 0.0
       },
@@ -149,14 +149,14 @@
         "sd_before": 0.3547,
         "sd_after": 0.25419,
         "ratio": 0.717,
-        "p_value": 0.14451
+        "p_value": 0.14447
       },
       "placebo_2022_01_03": {
         "months": 12,
         "n_before": 216,
         "n_after": 252,
         "sd_before": 0.09902,
-        "sd_after": 0.354,
+        "sd_after": 0.35399,
         "ratio": 3.575,
         "p_value": 0.0
       }
