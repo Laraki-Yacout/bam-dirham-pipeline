@@ -22,12 +22,12 @@
     }
   },
   "band_position": {
-    "last_date": "2026-12-15",
-    "last_position": 0.555,
-    "last_deviation_pct": 2.777,
+    "last_date": "2026-12-16",
+    "last_position": 0.587,
+    "last_deviation_pct": 2.937,
     "since_2020_min_position": -1.009,
     "since_2020_max_position": 0.995,
-    "since_2020_share_days_outer_quarter": 0.2473,
+    "since_2020_share_days_outer_quarter": 0.2471,
     "per_year": {
       "2018": {
         "avg": -0.153,
@@ -70,9 +70,9 @@
         "max": -0.183
       },
       "2026": {
-        "avg": -0.33,
+        "avg": -0.326,
         "min": -0.736,
-        "max": 0.555
+        "max": 0.587
       }
     }
   },
