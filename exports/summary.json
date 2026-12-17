@@ -1,12 +1,12 @@
 {
-  "generated_on": "2026-12-16",
+  "generated_on": "2026-12-17",
   "calibration": {
     "fit_used": "band_5pct",
-    "n_official_observations": 46,
-    "r2": 0.99004,
-    "implied_r_usd": 9.9938,
-    "implied_r_eur": 10.7209,
-    "mean_abs_error_central_pct": 0.1548,
+    "n_official_observations": 47,
+    "r2": 0.99019,
+    "implied_r_usd": 10.0011,
+    "implied_r_eur": 10.7161,
+    "mean_abs_error_central_pct": 0.1533,
     "max_abs_error_central_pct": 1.5603,
     "other_fits": {
       "band_2_5pct": {
@@ -15,24 +15,24 @@
         "implied_r_eur": null
       },
       "all": {
-        "n": 47,
-        "implied_r_usd": 9.9923,
-        "implied_r_eur": 10.7225
+        "n": 48,
+        "implied_r_usd": 9.9993,
+        "implied_r_eur": 10.7179
       }
     }
   },
   "band_position": {
     "last_date": "2026-12-16",
     "last_position": 0.587,
-    "last_deviation_pct": 2.937,
+    "last_deviation_pct": 2.934,
     "since_2020_min_position": -1.009,
-    "since_2020_max_position": 0.995,
+    "since_2020_max_position": 0.994,
     "since_2020_share_days_outer_quarter": 0.2471,
     "per_year": {
       "2018": {
         "avg": -0.153,
         "min": -0.619,
-        "max": 0.128
+        "max": 0.129
       },
       "2019": {
         "avg": -0.495,
@@ -41,8 +41,8 @@
       },
       "2020": {
         "avg": -0.373,
-        "min": -0.955,
-        "max": 0.71
+        "min": -0.956,
+        "max": 0.709
       },
       "2021": {
         "avg": -0.894,
@@ -50,24 +50,24 @@
         "max": -0.618
       },
       "2022": {
-        "avg": 0.104,
-        "min": -0.87,
-        "max": 0.995
+        "avg": 0.103,
+        "min": -0.871,
+        "max": 0.994
       },
       "2023": {
         "avg": 0.376,
-        "min": -0.321,
+        "min": -0.322,
         "max": 0.863
       },
       "2024": {
         "avg": -0.001,
-        "min": -0.316,
-        "max": 0.424
+        "min": -0.317,
+        "max": 0.423
       },
       "2025": {
         "avg": -0.701,
         "min": -1.009,
-        "max": -0.183
+        "max": -0.184
       },
       "2026": {
         "avg": -0.326,
@@ -82,7 +82,7 @@
       "months": 12,
       "n_before": 240,
       "n_after": 242,
-      "sd_before": 0.25421,
+      "sd_before": 0.25422,
       "sd_after": 0.16303,
       "ratio": 0.641,
       "p_value": 0.0
@@ -92,8 +92,8 @@
         "months": 6,
         "n_before": 120,
         "n_after": 121,
-        "sd_before": 0.28986,
-        "sd_after": 0.17179,
+        "sd_before": 0.28987,
+        "sd_after": 0.17181,
         "ratio": 0.593,
         "p_value": 5e-05
       },
@@ -101,8 +101,8 @@
         "months": 24,
         "n_before": 491,
         "n_after": 478,
-        "sd_before": 0.31026,
-        "sd_after": 0.14974,
+        "sd_before": 0.31027,
+        "sd_after": 0.14975,
         "ratio": 0.483,
         "p_value": 0.0
       },
@@ -110,8 +110,8 @@
         "months": 12,
         "n_before": 240,
         "n_after": 220,
-        "sd_before": 0.25421,
-        "sd_after": 0.16294,
+        "sd_before": 0.25422,
+        "sd_after": 0.16295,
         "ratio": 0.641,
         "p_value": 0.0
       },
@@ -147,15 +147,15 @@
         "n_before": 251,
         "n_after": 240,
         "sd_before": 0.35472,
-        "sd_after": 0.25421,
+        "sd_after": 0.25422,
         "ratio": 0.717,
-        "p_value": 0.14466
+        "p_value": 0.14474
       },
       "placebo_2022_01_03": {
         "months": 12,
         "n_before": 216,
         "n_after": 252,
-        "sd_before": 0.09904,
+        "sd_before": 0.09905,
         "sd_after": 0.35401,
         "ratio": 3.574,
         "p_value": 0.0
