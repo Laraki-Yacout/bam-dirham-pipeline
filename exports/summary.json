@@ -2,12 +2,12 @@
   "generated_on": "2026-12-21",
   "calibration": {
     "fit_used": "band_5pct",
-    "n_official_observations": 49,
-    "r2": 0.99044,
-    "implied_r_usd": 9.9867,
-    "implied_r_eur": 10.7255,
-    "mean_abs_error_central_pct": 0.1497,
-    "max_abs_error_central_pct": 1.5602,
+    "n_official_observations": 50,
+    "r2": 0.98974,
+    "implied_r_usd": 10.0382,
+    "implied_r_eur": 10.6881,
+    "mean_abs_error_central_pct": 0.1536,
+    "max_abs_error_central_pct": 1.5832,
     "other_fits": {
       "band_2_5pct": {
         "n": 1,
@@ -15,64 +15,64 @@
         "implied_r_eur": null
       },
       "all": {
-        "n": 50,
-        "implied_r_usd": 9.9843,
-        "implied_r_eur": 10.7278
+        "n": 51,
+        "implied_r_usd": 10.0359,
+        "implied_r_eur": 10.6903
       }
     }
   },
   "band_position": {
     "last_date": "2026-12-18",
-    "last_position": 0.681,
-    "last_deviation_pct": 3.406,
-    "since_2020_min_position": -1.009,
+    "last_position": 0.682,
+    "last_deviation_pct": 3.41,
+    "since_2020_min_position": -1.005,
     "since_2020_max_position": 0.995,
-    "since_2020_share_days_outer_quarter": 0.2475,
+    "since_2020_share_days_outer_quarter": 0.2449,
     "per_year": {
       "2018": {
-        "avg": -0.153,
-        "min": -0.619,
-        "max": 0.128
+        "avg": -0.144,
+        "min": -0.612,
+        "max": 0.141
       },
       "2019": {
-        "avg": -0.494,
-        "min": -0.858,
-        "max": -0.171
+        "avg": -0.489,
+        "min": -0.854,
+        "max": -0.164
       },
       "2020": {
-        "avg": -0.373,
-        "min": -0.954,
-        "max": 0.71
+        "avg": -0.369,
+        "min": -0.951,
+        "max": 0.711
       },
       "2021": {
-        "avg": -0.894,
-        "min": -1.006,
-        "max": -0.618
+        "avg": -0.889,
+        "min": -1.001,
+        "max": -0.612
       },
       "2022": {
         "avg": 0.105,
-        "min": -0.87,
+        "min": -0.867,
         "max": 0.995
       },
       "2023": {
-        "avg": 0.377,
-        "min": -0.321,
+        "avg": 0.378,
+        "min": -0.319,
         "max": 0.864
       },
       "2024": {
-        "avg": -0.001,
+        "avg": 0.001,
         "min": -0.316,
-        "max": 0.424
+        "max": 0.425
       },
       "2025": {
-        "avg": -0.701,
-        "min": -1.009,
+        "avg": -0.698,
+        "min": -1.005,
         "max": -0.183
       },
       "2026": {
-        "avg": -0.318,
-        "min": -0.736,
-        "max": 0.681
+        "avg": -0.314,
+        "min": -0.732,
+        "max": 0.682
       }
     }
   },
@@ -82,8 +82,8 @@
       "months": 12,
       "n_before": 240,
       "n_after": 242,
-      "sd_before": 0.2542,
-      "sd_after": 0.16302,
+      "sd_before": 0.25433,
+      "sd_after": 0.16311,
       "ratio": 0.641,
       "p_value": 0.0
     },
@@ -92,8 +92,8 @@
         "months": 6,
         "n_before": 120,
         "n_after": 121,
-        "sd_before": 0.28985,
-        "sd_after": 0.17178,
+        "sd_before": 0.28999,
+        "sd_after": 0.17192,
         "ratio": 0.593,
         "p_value": 5e-05
       },
@@ -101,8 +101,8 @@
         "months": 24,
         "n_before": 491,
         "n_after": 478,
-        "sd_before": 0.31025,
-        "sd_after": 0.14973,
+        "sd_before": 0.31038,
+        "sd_after": 0.14984,
         "ratio": 0.483,
         "p_value": 0.0
       },
@@ -110,8 +110,8 @@
         "months": 12,
         "n_before": 240,
         "n_after": 220,
-        "sd_before": 0.2542,
-        "sd_after": 0.16293,
+        "sd_before": 0.25433,
+        "sd_after": 0.16303,
         "ratio": 0.641,
         "p_value": 0.0
       },
@@ -146,18 +146,18 @@
         "months": 12,
         "n_before": 251,
         "n_after": 240,
-        "sd_before": 0.35471,
-        "sd_after": 0.2542,
+        "sd_before": 0.35484,
+        "sd_after": 0.25433,
         "ratio": 0.717,
-        "p_value": 0.14456
+        "p_value": 0.1451
       },
       "placebo_2022_01_03": {
         "months": 12,
         "n_before": 216,
         "n_after": 252,
-        "sd_before": 0.09903,
-        "sd_after": 0.354,
-        "ratio": 3.575,
+        "sd_before": 0.09914,
+        "sd_after": 0.35413,
+        "ratio": 3.572,
         "p_value": 0.0
       }
     },
